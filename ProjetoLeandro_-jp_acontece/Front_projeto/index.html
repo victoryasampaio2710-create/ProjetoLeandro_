@@ -22,7 +22,6 @@
             <nav aria-label="Menu principal">
                 <a href="#inicio">Início</a>
                 <a href="#zonas">Conheça a cidade</a>
-                <a href="#turismo">Pontos turísticos</a>
                 <a href="#eventos">Eventos</a>
                 <a href="#cultura">Cultura</a>
             </nav>
@@ -45,7 +44,17 @@
                     </p>
                     <a class="button" href="#zonas">Explore as regiões</a>
                 </div>
-                <img src="view/img/imagem_principal.png" alt="Paisagem de João Pessoa">
+                <div class="carrosel">
+                    <div class="carrosel-track">
+                        <img id="slide1"src="img/imagem_principal.png" alt="Paisagem de João Pessoa">
+                        <img id="slide2" src="img/centro.png" alt="Centro histórico de João Pessoa">
+                        <img id="slide1"src="img/imagem_principal.png" alt="Paisagem de João Pessoa">
+                    </div>
+                    <div class="carrosel-nav">
+                        <a href="#slide1"></a>
+                        <a href="#slide2"></a>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -63,7 +72,7 @@
                     <!-- ZONA NORTE -->
                     <article class="zone-card" id="zona-norte">
 
-                        <img src="./view/img/norte.png"
+                        <img src="./img/norte.png"
                              alt="Paisagem da Zona Norte de João Pessoa">
 
                         <div class="card-content">
@@ -96,7 +105,7 @@
                                 <li>Praça Marechal Castelo Branco</li>
                             </ul>
 
-                            <a href="norte.html" class="button">
+                            <a href="./view/norte.html" class="button" target="_blank">
                                 Conheça a Zona Norte
                             </a>
                         </div>
@@ -107,7 +116,7 @@
                     <!-- ZONA SUL -->
                     <article class="zone-card" id="zona-sul">
 
-                        <img src="./view/img/sul.png"
+                        <img src="./img/sul.png"
                              alt="Paisagem da Zona Sul de João Pessoa">
 
                         <div class="card-content">
@@ -153,7 +162,7 @@
                                 <li>Praça Dorcas Teles – Parque Linear Valentina II</li>
                             </ul>
 
-                            <a href="sul.html" class="button">
+                            <a href="./view/sul.html" class="button" target="_blank">
                                 Conheça a Zona Sul
                             </a>
                         </div>
@@ -164,7 +173,7 @@
                     <!-- CENTRO -->
                     <article class="zone-card" id="centro">
 
-                        <img src="./view/img/centro.png" alt="Centro histórico de João Pessoa">
+                        <img src="./img/centro.png" alt="Centro histórico de João Pessoa">
 
                         <div class="card-content">
                             <h3>Centro / Região Central</h3>
@@ -203,7 +212,7 @@
                                 <li>Feira Livre de Jaguaribe</li>
                             </ul>
 
-                            <a href="centro.html" class="button">
+                            <a href="./view/centro.html" class="button" target="_blank">
                                 Conheça o Centro
                             </a>
                         </div>
@@ -214,7 +223,7 @@
                     <!-- ZONA LESTE -->
                     <article class="zone-card" id="zona-leste">
 
-                        <img src="./view/img/leste.png"
+                        <img src="./img/leste.png"
                              alt="Orla e praias da Zona Leste de João Pessoa">
 
                         <div class="card-content">
@@ -251,7 +260,7 @@
                                 <li>Parque Linear Parahyba 4</li>
                             </ul>
 
-                            <a href="leste.html" class="button">
+                            <a href="./view/leste.html" class="button" target="_blank">
                                 Conheça a Zona Leste
                             </a>
                         </div>
@@ -262,7 +271,7 @@
                     <!-- ZONA OESTE -->
                     <article class="zone-card" id="zona-oeste">
 
-                        <img src="./view/img/imagem_principal.png"
+                        <img src="./img/imagem_principal.png"
                              alt="Paisagem da Zona Oeste de João Pessoa">
 
                         <div class="card-content">
@@ -294,7 +303,7 @@
                                 <li>Ilha do Bispo</li>
                             </ul>
 
-                            <a href="oeste.html" class="button">
+                            <a href="./view/oeste.html" class="button" target="_blank">
                                 Conheça a Zona Oeste
                             </a>
                         </div>
@@ -304,30 +313,6 @@
                 </div>
             </div>
         </section>
-
-
-        <!-- PONTOS TURÍSTICOS -->
-        <section id="turismo">
-
-            <h2>Pontos Turísticos de João Pessoa</h2>
-
-            <p>
-                Descubra praias, parques, praças, monumentos,
-                museus e lugares que fazem parte da história
-                e da beleza de João Pessoa.
-            </p>
-
-            <p>
-                Os pontos turísticos estão organizados por região.
-                Escolha uma zona para explorar os locais de visitação.
-            </p>
-
-            <a href="#zonas">
-                Explorar pontos turísticos por região
-            </a>
-
-        </section>
-
 
         <!-- EVENTOS -->
         <!-- SEÇÃO DE EVENTOS -->
@@ -462,7 +447,6 @@
             <nav aria-label="Links do rodapé">
                 <a href="#inicio">Início</a>
                 <a href="#zonas">Regiões</a>
-                <a href="#turismo">Turismo</a>
                 <a href="#eventos">Eventos</a>
                 <a href="#cultura">Cultura</a>
                 <a href="norte.html">Zona Norte</a>

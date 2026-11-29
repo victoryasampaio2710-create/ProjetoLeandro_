@@ -104,6 +104,27 @@ li::marker { color: var(--accent); }
 .evento-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .evento { padding: 20px; }
 .evento a { font-weight: 800; }
+.carrosel { 
+  position: relative; width: 600px; max-width: 100%; margin:auto; overflow:hidden;
+}
+.carrosel-track {
+  display: flex; overflow-x:auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; animation: slide 12s infinite;
+}
+.carrosel-track::-webkit-scrollbar { 
+  display: none; 
+}
+.carrosel-track img {
+  width: 100%; flex-shrink: 0; scroll-snap-align: start; object-fit:cover;
+}
+.carrosel-nav {
+  display: flex; justify-content: center; margin-top: 10px; gap: 8px;
+}
+.carrosel-nav a {
+  width: 12px; height: 12px; border-radius: 50%; background: var(--line); transition: background 0.3s; display: inline-block;
+}
+.carrosel-nav a:hover {
+  background: #555;
+}
 
 .site-footer, footer { background: var(--primary-dark); color: white; text-align: center; padding: 28px 0; }
 footer a { color: white; }
