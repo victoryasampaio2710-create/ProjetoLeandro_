@@ -44,16 +44,21 @@
                     </p>
                     <a class="button" href="#zonas">Explore as regiões</a>
                 </div>
-                <div class="carrosel">
+                <div class="carrosel" aria-label="Imagens de João Pessoa">
+                    <input class="carrosel-radio" type="radio" name="carrosel" id="slide1" checked>
+                    <input class="carrosel-radio" type="radio" name="carrosel" id="slide2">
                     <div class="carrosel-track">
-                        <img id="slide1"src="img/imagem_principal.png" alt="Paisagem de João Pessoa">
-                        <img id="slide2" src="img/centro.png" alt="Centro histórico de João Pessoa">
-                        <img id="slide1"src="img/imagem_principal.png" alt="Paisagem de João Pessoa">
+                        <img src="img/imagem_principal.png" alt="Paisagem de João Pessoa">
+                        <img src="img/centro.png" alt="Centro histórico de João Pessoa">
                     </div>
-                    <div class="carrosel-nav">
-                        <a href="#slide1"></a>
-                        <a href="#slide2"></a>
+                    <div class="carrosel-nav" aria-label="Escolher imagem">
+                        <label for="slide1" aria-label="Ir para imagem 1"></label>
+                        <label for="slide2" aria-label="Ir para imagem 2"></label>
                     </div>
+                    <label class="carrosel-control anterior anterior-1" for="slide2" aria-label="Imagem anterior">‹</label>
+                    <label class="carrosel-control proximo proximo-1" for="slide2" aria-label="Próxima imagem">›</label>
+                    <label class="carrosel-control anterior anterior-2" for="slide1" aria-label="Imagem anterior">‹</label>
+                    <label class="carrosel-control proximo proximo-2" for="slide1" aria-label="Próxima imagem">›</label>
                 </div>
             </div>
         </section>
