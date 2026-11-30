@@ -211,8 +211,17 @@ li::marker { color: var(--accent); }
 .carrosel #slide2:checked ~ .anterior-2,
 .carrosel #slide2:checked ~ .proximo-2 { display: grid; }
 
-.site-footer, footer { background: var(--primary-dark); color: white; text-align: center; padding: 28px 0; }
-footer a { color: white; }
+.site-footer, footer { 
+  background: var(--primary-dark); color: white; text-align: center; padding: 28px 0;
+}
+
+footer nav {
+  justify-content: center;
+}
+
+footer a { 
+  color: white;
+ }
 
 @media (max-width: 860px) {
   .site-header .container, .hero-grid { grid-template-columns: 1fr; display: grid; }
